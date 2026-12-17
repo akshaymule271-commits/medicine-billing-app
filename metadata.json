@@ -1,0 +1,6 @@
+{
+  "name": "MedLedger Pharmacy Management",
+  "description": "Full-stack Medical Store & Pharmacy Billing, Inventory, GST, Expiry, and Prescription Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
